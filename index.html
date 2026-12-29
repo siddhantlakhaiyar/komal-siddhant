@@ -386,6 +386,19 @@
     #toast {
       transition: opacity 0.3s ease, transform 0.3s ease;
     }
+
+    @media (max-width: 639px) {
+      #invite-view { padding-top: 3rem !important; padding-bottom: 1.5rem !important; }
+      .invite-footer-strip { padding: 13px 12px 15px !important; }
+      .invite-footer-strip .cd-kicker { font-size: 9px !important; letter-spacing: 0.2em !important; margin-bottom: 7px !important; }
+      .invite-footer-strip #cd-days, .invite-footer-strip #cd-hours, .invite-footer-strip #cd-mins, .invite-footer-strip #cd-secs { font-size: 1.18rem !important; line-height: 1.15 !important; }
+      .invite-footer-strip .cd-unit { font-size: 8.5px !important; margin-top: 1px !important; }
+      .invite-footer-strip .hairline-gold { margin-top: 10px !important; margin-bottom: 11px !important; }
+      .invite-footer-strip .luxe-btn-row { flex-wrap: nowrap !important; gap: 8px !important; }
+      .invite-footer-strip .btn-luxe { padding: 7px 11px !important; font-size: 11px !important; gap: 5px !important; letter-spacing: 0.01em !important; white-space: nowrap !important; }
+      .invite-footer-strip .btn-luxe svg { width: 12px !important; height: 12px !important; flex-shrink: 0; }
+      #invite-view footer { margin-top: 14px !important; }
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-purple-100 selection:text-purple-900">
@@ -460,26 +473,26 @@
       </div>
 
       <!-- Seamless Lilac-Watercolor Footer Strip: Countdown + Aesthetic Links -->
-      <div class="px-5 py-7 sm:px-9 text-center bg-[#f9f6fc]/95 border-t border-[#e5dbf0]">
-        <p class="text-[10.5px] uppercase tracking-[0.28em] text-[#8d77ab] font-medium mb-3.5">
+      <div class="invite-footer-strip px-5 py-7 sm:px-9 text-center bg-[#f9f6fc]/95 border-t border-[#e5dbf0]">
+        <p class="cd-kicker text-[10.5px] uppercase tracking-[0.28em] text-[#8d77ab] font-medium mb-3.5">
           Counting Down To 10 March 2027
         </p>
         <div class="grid grid-cols-4 divide-x divide-[#e4d9f0] max-w-md mx-auto">
           <div class="px-2">
             <div id="cd-days" class="font-serif-editorial text-2xl sm:text-3xl text-[#5c4978]">0</div>
-            <div class="text-[10px] uppercase tracking-[0.18em] text-[#7e718c] mt-0.5">Days</div>
+            <div class="cd-unit text-[10px] uppercase tracking-[0.18em] text-[#7e718c] mt-0.5">Days</div>
           </div>
           <div class="px-2">
             <div id="cd-hours" class="font-serif-editorial text-2xl sm:text-3xl text-[#5c4978]">00</div>
-            <div class="text-[10px] uppercase tracking-[0.18em] text-[#7e718c] mt-0.5">Hours</div>
+            <div class="cd-unit text-[10px] uppercase tracking-[0.18em] text-[#7e718c] mt-0.5">Hours</div>
           </div>
           <div class="px-2">
             <div id="cd-mins" class="font-serif-editorial text-2xl sm:text-3xl text-[#5c4978]">00</div>
-            <div class="text-[10px] uppercase tracking-[0.18em] text-[#7e718c] mt-0.5">Mins</div>
+            <div class="cd-unit text-[10px] uppercase tracking-[0.18em] text-[#7e718c] mt-0.5">Mins</div>
           </div>
           <div class="px-2">
             <div id="cd-secs" class="font-serif-editorial text-2xl sm:text-3xl text-[#5c4978]">00</div>
-            <div class="text-[10px] uppercase tracking-[0.18em] text-[#7e718c] mt-0.5">Secs</div>
+            <div class="cd-unit text-[10px] uppercase tracking-[0.18em] text-[#7e718c] mt-0.5">Secs</div>
           </div>
         </div>
         <p id="countdown-status" class="hidden text-xs text-[#5c4978] mt-2.5"></p>
@@ -487,7 +500,7 @@
         <div class="hairline-gold my-6"></div>
 
         <!-- Primary Aesthetic Stationery Buttons -->
-        <div class="flex flex-wrap items-center justify-center gap-3.5">
+        <div class="luxe-btn-row flex flex-wrap items-center justify-center gap-3.5">
           <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Windsor+Exhibition+Road+Patna+Bihar"
             target="_blank" rel="noopener noreferrer"
             class="btn-luxe btn-luxe-primary">
